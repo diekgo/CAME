@@ -1,0 +1,9 @@
+# CAME · ETSIDI-UPM
+
+Material de estudio de **Control y Accionamientos de Máquinas Eléctricas** (GIE).
+
+| Parcial | Contenido | Abrir |
+|---|---|---|
+| Parcial 1 | Temas 1, 2 y 3 · 50 preguntas tipo test | [`parcial1/`](parcial1/) |
+
+El quiz es un único archivo HTML: funciona en el móvil y guarda el progreso en el propio navegador.
